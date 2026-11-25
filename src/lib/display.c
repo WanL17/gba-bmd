@@ -1,7 +1,7 @@
 #include "sdk.h"
 
 static void display_helper_header(input_t *input) {
-    switch (input->option) {
+    switch (input->args.header.option) {
         case DUMP :
             printf("Usage: %s header dump [ARGS] [GBA_FILES]...\n\n"
                 TAB"dump / display cartridge header information\n\n"
@@ -29,9 +29,12 @@ static void display_helper_header(input_t *input) {
 
 static void display_helper_emu() {
     printf("Usage: %s emu [ARGS]\n\n"
-        TAB"start the emulator\n\n"
+        TAB"start the GBA emulator\n\n"
         "Args :\n"
-        TAB"--help"TAB"Show this message and exit.\n\n", PROGRAM_NAME);
+        TAB"-r"TAB"--rom PATH"TAB "  ""rom to emulate [required]\n"
+        TAB"-s"TAB"--start"TAB TAB "  ""automatically start the emulator\n"
+        TAB"-f"TAB"--fullscreen"TAB "start the emulator in fullscreen mode\n"
+        TAB"--help"TAB TAB TAB TAB "  ""Show this message and exit.\n\n", PROGRAM_NAME);
 }
 
 static void display_helper_build() {

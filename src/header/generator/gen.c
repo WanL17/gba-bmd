@@ -35,5 +35,6 @@ int header_gen(string *gen_args) {
     write(output_fd, binary_content, infos.st_size);
     close(output_fd);
     close(binary_fd);
+    printf("Output file succesfully generated.");
     return EXIT_SUCCESS;
 }

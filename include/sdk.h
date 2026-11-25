@@ -14,7 +14,9 @@
 
     #include "lib.h"
     #include "input.h"
-    #include "rom.h"
+    #include "header.h"
+    #include "build.h"
+    #include "emu.h"
 
     #define PROGRAM_NAME "sdk"
 

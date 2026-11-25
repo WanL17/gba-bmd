@@ -8,4 +8,6 @@ doc.md
 *.txt
 subjects
 *.S
+emulator
+*.png
 *.ld

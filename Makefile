@@ -7,11 +7,16 @@ NAME    = sdk
 SRC    	= src/sdk.c \
 		  src/input/input.c \
 		  src/input/error.c \
+		  src/input/build.c \
+		  src/input/emu.c \
+		  src/input/header.c \
 		  src/header/dump/dump.c \
 		  src/header/dump/infos.c \
 		  src/header/dump/display.c \
 		  src/header/generator/gen.c \
 		  src/header/generator/file.c \
+		  src/build/build.c \
+		  src/emulator/emulator.c \
 		  src/lib/array.c \
 		  src/lib/error.c \
 		  src/lib/display.c \
