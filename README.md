@@ -45,13 +45,12 @@ roms/pkm_emerald.gba:
 
 This command is used to generate a rom header from a binary file containing a body and an output file name.
 
-## 2. Build
+### 1.3 Build rom
 
-## 3. Emu
+## 1.4 Emulator
 
 This command is used to launch a the emulator from a rom, the launcher can be launch instantly and in fullscreen. \
-For this command to work you will have to bring your own copy of the ayyboy-advance emulator here : https://github.com/YannMagnin/ayyboy-advance \
-Or you could bring the repository of the emulator at the root of this repo and it will build and launch the emulator.
+For this command to work you will have to bring your own copy of the ayyboy-advance emulator and bring it at the root of the project : https://github.com/YannMagnin/ayyboy-advance \
 
 ## Documentation
 
