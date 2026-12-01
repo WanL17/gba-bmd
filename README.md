@@ -47,7 +47,7 @@ This command is used to generate a rom header from a binary file containing a bo
 
 ### 1.3 Build rom
 
-## 1.4 Emulator
+### 1.4 Emulator
 
 This command is used to launch a the emulator from a rom, the launcher can be launch instantly and in fullscreen. \
 For this command to work you will have to bring your own copy of the ayyboy-advance emulator and bring it at the root of the project : https://github.com/YannMagnin/ayyboy-advance \
