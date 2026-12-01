@@ -6,7 +6,10 @@ int input_error_handling_build(input_t *input) {
 }
 
 int input_error_handling_emu(input_t *input) {
-    if (!input->args.emu.rom) return EXIT_FAILURE;
+    if (!input->args.emu.rom) {
+        input->err = new_error("rom flag is needed for emulation.");
+        return EXIT_FAILURE;
+    }
     return EXIT_SUCCESS;
 }
 

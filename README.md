@@ -43,9 +43,16 @@ roms/pkm_emerald.gba:
 
 ### 1.2 Header generation
 
-This command is used to generate a rom header from a binary file containing a body and an output file name .
+This command is used to generate a rom header from a binary file containing a body and an output file name.
+
+## 2. Build
+
+## 3. Emu
+
+This command is used to launch a the emulator from a rom, the launcher can be launch instantly and in fullscreen. \
+For this command to work you will have to bring your own copy of the ayyboy-advance emulator here : https://github.com/YannMagnin/ayyboy-advance \
+Or you could bring the repository of the emulator at the root of this repo and it will build and launch the emulator.
 
 ## Documentation
 
-- https://problemkaputt.de/gbatek.htm
-- https://github.com/ioncodes/ayyboy-advance
+https://problemkaputt.de/gbatek.htm

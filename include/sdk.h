@@ -11,6 +11,7 @@
     #include <string.h>
     #include <dirent.h>
     #include <inttypes.h>
+    #include <wait.h>
 
     #include "lib.h"
     #include "input.h"

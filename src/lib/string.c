@@ -10,6 +10,7 @@ int str_is_file(string str) {
     if (!str) return EXIT_FAILURE;
     int fd = open(str, O_RDONLY);
     if (fd < 0) return EXIT_FAILURE;
+    print("oui");
     close(fd);
     struct stat infos;
     if (stat(str, &infos) == -1) return EXIT_FAILURE;

@@ -38,7 +38,7 @@ static void display_helper_emu() {
 }
 
 static void display_helper_build() {
-    printf("Usage: %s build [ARGS]\n\n"
+    printf("Usage: %s build [ARGS] build_name\n\n"
         TAB"header manipulation\n\n"
         "Args :\n"
         TAB"--help"TAB"Show this message and exit.\n\n", PROGRAM_NAME);

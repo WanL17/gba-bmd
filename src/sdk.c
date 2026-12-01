@@ -50,7 +50,7 @@ int main(int argc, char **argv)
 {
     input_t input = {{0}, NO_CMD, {0}, argv, 0, false};
     if (parse_input(&input) != EXIT_SUCCESS || input.err.er == true) {
-        printf("%s: input error: %s\n", PROGRAM_NAME, input.err.output);
+        printf("%s: "RED_COLOR"input error"WHITE_COLOR": %s\n", PROGRAM_NAME, input.err.output);
         empty_input(&input);
         return EXIT_FAILURE;
     }
