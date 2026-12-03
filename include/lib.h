@@ -28,5 +28,7 @@ int print(string str);
 char lowercase_to_uppercase(char c);
 char **str_to_array(char *str, char separator);
 int str_is_file(string str);
+int strlength(string str);
+string strmerge(string str1, string str2);
 
 #endif

@@ -1,6 +1,6 @@
 #include "sdk.h"
 
-static void execute_command(string rom, string fullscreen, string start) {
+static void execute_emu_command(string rom, string fullscreen, string start) {
     int status = EXIT_SUCCESS;
     pid_t pid = fork();
     if (pid == FAIL) {
@@ -30,6 +30,6 @@ int launch_emulator(emu_input_args_t *emu) {
         print_error(new_error("no gba emulator found."));
         return EXIT_FAILURE;
     }
-    execute_command(emu->rom, emu->fullscreen == true ? "--fullscreen" : NULL, emu->start == true ? "--start" : NULL);
+    execute_emu_command(emu->rom, emu->fullscreen == true ? "--fullscreen" : NULL, emu->start == true ? "--start" : NULL);
     return EXIT_SUCCESS;
 }

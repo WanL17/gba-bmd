@@ -58,7 +58,7 @@ void write_data_output(int fd, string game_title) {
 }
 
 int create_output(char *filename) {
-    int fd = open(filename, O_WRONLY | O_CREAT | O_TRUNC);
+    int fd = open(filename, O_WRONLY | O_CREAT | O_TRUNC, S_IRWXU | S_IRWXG | S_IRWXO);
     if (fd < 0) {
         print_error(new_error("failed to open/create output file."));
         return FAIL;
