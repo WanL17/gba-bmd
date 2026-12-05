@@ -24,7 +24,7 @@ static void write_game_title(int fd, string game_title, uint *checksum) {
         write(fd, "\0", 1);
 }
 
-static void write_game_code(int fd, uint adress, string game_title, uint *checksum) {
+static void write_game_code(int fd, string game_title, uint *checksum) {
     write(fd, "C", 1);
     write(fd, &game_title[0], 1);
     int mid = strlen(game_title) / 2;
@@ -32,7 +32,10 @@ static void write_game_code(int fd, uint adress, string game_title, uint *checks
         mid += 1;
     write(fd, &game_title[mid], 1);
     write(fd, "E", 1);
-    (*checksum) -= 'C' - game_title[0] - game_title[mid] - 'E';
+    (*checksum) -= 'C';
+    (*checksum) -= game_title[0];
+    (*checksum) -= game_title[mid];
+    (*checksum) -= 'E';
 }
 
 void write_data_output(int fd, string game_title) {
@@ -44,14 +47,17 @@ void write_data_output(int fd, string game_title) {
     write_nintendo_logo(fd);
     uint checksum = 0;
     write_game_title(fd, game_title, &checksum);
-    write_game_code(fd, bytes[0], game_title, &checksum);
+    write_game_code(fd, game_title, &checksum);
     char maker[MAKER_CODE_LEN] = {54, 55};
+    checksum -= maker[0];
+    checksum -= maker[1];
     write(fd, maker, MAKER_CODE_LEN);
     uint fixed_value = FIXED_VALUE_DEFAULT;
-    checksum -= maker[0] - maker[1] - fixed_value;
+    checksum -= fixed_value;
     write(fd, &fixed_value, sizeof(uint8_t));
     for (int i = 0; i < MAIN_UNIT_CODE_LEN + DEVICE_TYPE_LEN + RESERVED_AREA_LEN + SOFTWARE_VERSION_LEN; i++)
         write(fd, "\0", 1);
+    checksum = checksum - 0x19 & 0xFF;
     write(fd, &checksum, sizeof(uint8_t));
     for (int i = 0; i < 2; i++)
         write(fd, "\0", 1);

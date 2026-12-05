@@ -167,7 +167,7 @@ int getSoftwareVersion(rom_header_t *rom) {
 }
 
 int getChecksum(rom_header_t *rom) {
-    lseek(rom->file, 189, SEEK_SET);
+    lseek(rom->file, 0xBD, SEEK_SET);
     if (read(rom->file, &rom->checksum[CHECKSUM_ROM_INDEX], CHECKSUM_LEN) <= 0) {
         close(rom->file);
         print_error(new_error("error while reading file"));
