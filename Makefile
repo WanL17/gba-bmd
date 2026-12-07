@@ -16,6 +16,7 @@ SRC    	= src/sdk.c \
 		  src/header/generator/gen.c \
 		  src/header/generator/file.c \
 		  src/build/build.c \
+		  src/build/file.c \
 		  src/emu/emulator.c \
 		  src/lib/array.c \
 		  src/lib/error.c \

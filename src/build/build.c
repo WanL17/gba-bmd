@@ -44,6 +44,8 @@ int build_rom(string build) {
     string gen[3] = {bin, output, build};
     if (header_gen(gen) != EXIT_SUCCESS) return EXIT_FAILURE;
     printf("build successful, %s has been created.\n", output);
+    if (remove_file(bin) == EXIT_FAILURE) EXIT_FAILURE;
+    if (remove_file(elf) == EXIT_FAILURE) EXIT_FAILURE;
     free(elf);
     free(bin);
     free(output);

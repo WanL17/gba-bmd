@@ -47,10 +47,12 @@ This command is used to generate a rom header from a binary file containing a bo
 
 ### 1.3 Build rom
 
+This command create a gba rom from a given name in the input. An assembly file name bootstrap.S is currently needed at the root of the project for this command to work.
+
 ### 1.4 Emulator
 
 This command is used to launch a the emulator from a rom, the launcher can be launch instantly and in fullscreen. \
-For this command to work you will have to bring your own copy of the ayyboy-advance emulator and bring it at the root of the project : https://github.com/YannMagnin/ayyboy-advance \
+For this command to work you will have to bring your own copy of the ayyboy-advance emulator and bring it at the root of the project : https://github.com/YannMagnin/ayyboy-advance
 
 ## Documentation
 
