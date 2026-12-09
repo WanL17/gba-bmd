@@ -40,4 +40,8 @@ fclean: clean
 
 re:	fclean all
 
-.PHONY : all clean fclean re
+main:
+	arm-none-eabi-gcc -mcpu=arm7tdmi -c gba_main.c
+	arm-none-eabi-objdump -j .text -D gba_main.o
+
+.PHONY: all clean fclean re main

@@ -7,6 +7,7 @@ vgcore*
 doc.md
 *.txt
 subjects
+*.png
 *.S
 emulator
 *.png
@@ -16,3 +17,7 @@ saves
 *.bin
 *.elf
 roms
+docs
+*.map
+test*
+bootstrap*

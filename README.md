@@ -1,4 +1,4 @@
-# Game Boy Advance - Bare Metal Advancement
+# Game Boy Advance - SDK && Bare Metal Development
 
 This is a CLI in which you can create a GBA Rom, or retrieve informations from one.
 
@@ -57,3 +57,4 @@ For this command to work you will have to bring your own copy of the ayyboy-adva
 ## Documentation
 
 https://problemkaputt.de/gbatek.htm
+https://problemkaputt.de/gbatek-gba-memory-map.htm
